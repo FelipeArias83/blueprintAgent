@@ -200,6 +200,8 @@ Se instalan desde `requirements.txt`:
 - `python-dotenv>=1.0.1`
 - `langchain-text-splitters>=0.1.0`
 
-## Licencia
+## Licencia y autoria
 
-Este proyecto no tiene una licencia definida actualmente. Todos los derechos sobre el código fuente están reservados. Se actualizará esta sección en el futuro si se decide liberar bajo una licencia de código abierto.
+Copyright (c) 2026 Felipe Arias. Todos los derechos reservados.
+
+Este proyecto es propiedad de su autor y no puede copiarse, modificarse ni distribuirse sin permiso escrito. Consulta el archivo [LICENSE](LICENSE).

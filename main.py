@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Felipe Arias. All rights reserved. See LICENSE.
 import os
 from pathlib import Path
 from typing import Any

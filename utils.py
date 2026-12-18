@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Felipe Arias. All rights reserved. See LICENSE.
 """Utility and helper functions: session management, ChromaDB, filesystem, ZIP handling."""
 
 import hashlib

@@ -18,3 +18,9 @@ logs/
 # Generated outputs (keep folder via .gitkeep)
 output/**
 !output/.gitkeep
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+.streamlit/secrets.toml

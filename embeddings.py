@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Felipe Arias. All rights reserved. See LICENSE.
 """Local deterministic embedding function (no external service required)."""
 
 from chromadb.api.types import Documents, EmbeddingFunction, Embeddings

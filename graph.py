@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Felipe Arias. All rights reserved. See LICENSE.
 """LangGraph agent graph: reasoning node + tools node."""
 
 import os

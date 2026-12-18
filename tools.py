@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Felipe Arias. All rights reserved. See LICENSE.
 """LangChain tools exposed to the LangGraph agent."""
 
 import json

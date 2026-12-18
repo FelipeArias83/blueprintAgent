@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Felipe Arias. All rights reserved. See LICENSE.
 """Text constants and templates for the Streamlit app UI and agent prompt."""
 
 # UI: app shell and sidebar

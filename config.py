@@ -1,3 +1,4 @@
+# Copyright (c) 2026 Felipe Arias. All rights reserved. See LICENSE.
 """Centralized configuration: paths and global constants."""
 
 from pathlib import Path
