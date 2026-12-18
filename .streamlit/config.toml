@@ -1,0 +1,8 @@
+[server]
+maxUploadSize = 250
+
+[logger]
+level = "info"
+
+[theme]
+primaryColor = "#FF6E40"
